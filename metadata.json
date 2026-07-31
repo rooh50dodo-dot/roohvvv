@@ -1,0 +1,6 @@
+{
+  "name": "إدارة وتدوير مفاتيح API الذكية",
+  "description": "لوحة تحكم وتدوير مفاتيح API للذكاء الاصطناعي (Gemini, OpenRouter, OpenAI) مع شريط نسبة الاستخدام ومحول Proxy زكي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
